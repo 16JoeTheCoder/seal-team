@@ -1,0 +1,114 @@
+[
+  {
+    "id": "SHELL_SHOCKED",
+    "name": "Shell-Shocked",
+    "kind": "SCAR",
+    "statMods": { "composure": -0.14, "aim": -0.05 },
+    "triggerHint": "Survived an RPG or claymore blast at close range",
+    "storyTemplate": "{callsign} was blown sideways by an explosive concussion during {mission}. Their ears still ring whenever automatic fire erupts nearby."
+  },
+  {
+    "id": "HYPERVIGILANT",
+    "name": "Hypervigilant",
+    "kind": "SCAR",
+    "statMods": { "aim": 0.08, "composure": -0.12 },
+    "triggerHint": "Sustained prolonged suppression in combat",
+    "storyTemplate": "Pinned behind splintering cover during {mission}, {callsign} stopped sleeping more than two hours at a time—eyes glued to every roofline."
+  },
+  {
+    "id": "PHANTOM_SIRENS",
+    "name": "Phantom Sirens",
+    "kind": "SCAR",
+    "statMods": { "reload": -0.08, "composure": -0.1 },
+    "triggerHint": "Pinned down while teammates took heavy fire",
+    "storyTemplate": "After hearing the radio choke with distress calls across {mission}, {callsign} still flinches at distant dust-storm gusts and turbine whine."
+  },
+  {
+    "id": "SURVIVORS_GUILT",
+    "name": "Survivor's Guilt",
+    "kind": "SCAR",
+    "statMods": { "composure": -0.12, "moveSpeed": 0.05 },
+    "triggerHint": "Witnessed a squadmate killed in action",
+    "storyTemplate": "{callsign} walked off the bird from {mission} without {ally}. They now volunteer for point on every door, refusing to let anyone else take the first round."
+  },
+  {
+    "id": "SHRAPNEL_LIMP",
+    "name": "Shrapnel Limp",
+    "kind": "SCAR",
+    "statMods": { "moveSpeed": -0.12, "composure": 0.04 },
+    "triggerHint": "Sustained severe wounds or went down in combat",
+    "storyTemplate": "Field surgeons pulled two twisted copper fragments from {callsign}'s calf after {mission}, leaving a stiff stride that stiffens in desert cold."
+  },
+  {
+    "id": "TRIGGER_HAPPY",
+    "name": "Trigger-Happy",
+    "kind": "SCAR",
+    "statMods": { "reload": 0.09, "aim": -0.09 },
+    "triggerHint": "Multiple frantic close-quarters engagements",
+    "storyTemplate": "After clearing smoke-choked hallways in {mission} by pure reflex, {callsign} dumps magazines faster than doctrine allows."
+  },
+  {
+    "id": "TUNNEL_VISION",
+    "name": "Tunnel Vision",
+    "kind": "SCAR",
+    "statMods": { "aim": 0.06, "moveSpeed": -0.07 },
+    "triggerHint": "Witnessed brutal close-quarters dismemberment",
+    "storyTemplate": "What {callsign} saw inside the breach room at {mission} never quite fades—they lock onto their front sight post and block out everything else."
+  },
+  {
+    "id": "NIGHT_TERRORS",
+    "name": "Night Terrors",
+    "kind": "SCAR",
+    "statMods": { "composure": -0.1, "reload": -0.05 },
+    "triggerHint": "Fought through darkness or near bleed-out",
+    "storyTemplate": "Bleeding out in the dark during {mission} left {callsign} waking in cold sweat, fingers curling for a tourniquet that isn't there."
+  },
+  {
+    "id": "COLD_BLOODED",
+    "name": "Cold-Blooded",
+    "kind": "VETERAN",
+    "statMods": { "aim": 0.12, "composure": 0.1 },
+    "triggerHint": "Eliminated 4+ hostiles with clinical precision",
+    "storyTemplate": "{callsign} dropped {count} insurgents during {mission} without their pulse ever spiking above resting. Pure lethal discipline."
+  },
+  {
+    "id": "ROOFTOP_GHOST",
+    "name": "Rooftop Ghost",
+    "kind": "VETERAN",
+    "statMods": { "aim": 0.15, "reload": 0.06 },
+    "triggerHint": "Scored elevated overwatch kills",
+    "storyTemplate": "Perched above the dust haze of {mission}, {callsign} owned every alley lane—turning hostile flankers into red mist from the parapet."
+  },
+  {
+    "id": "IRON_NERVES",
+    "name": "Iron Nerves",
+    "kind": "VETERAN",
+    "statMods": { "composure": 0.18, "reload": 0.06 },
+    "triggerHint": "Held ground under intense suppressing fire",
+    "storyTemplate": "Concrete dust rained down on {callsign}'s helmet throughout {mission}, yet they reloaded smoothly and returned accurate bursts through the chaos."
+  },
+  {
+    "id": "POINTMAN_INSTINCT",
+    "name": "Pointman Instinct",
+    "kind": "VETERAN",
+    "statMods": { "moveSpeed": 0.1, "aim": 0.07 },
+    "triggerHint": "Survived multiple close-quarters kills",
+    "storyTemplate": "First through every fatal funnel in {mission}, {callsign} reads doorway angles half a second before the muzzle even clears the jamb."
+  },
+  {
+    "id": "COMBAT_SURGEON",
+    "name": "Combat Surgeon",
+    "kind": "VETERAN",
+    "statMods": { "moveSpeed": 0.08, "composure": 0.12 },
+    "triggerHint": "Stabilized or dragged a downed squadmate under fire",
+    "storyTemplate": "Under snapping AK rounds during {mission}, {callsign} dragged {ally} behind cover and cinched a tourniquet with steady, blood-slick gloves."
+  },
+  {
+    "id": "BREACH_BREAKER",
+    "name": "Breach Breaker",
+    "kind": "VETERAN",
+    "statMods": { "reload": 0.12, "moveSpeed": 0.07 },
+    "triggerHint": "Led explosive door breaches and room clears",
+    "storyTemplate": "When the frame charge blew the hinges off in {mission}, {callsign} was already through the smoke, clearing the room before the echoes died."
+  }
+]
